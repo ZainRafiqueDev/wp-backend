@@ -7,10 +7,8 @@ dist
 /var/
 evals/rag/artifacts/
 local_schema_dump.sql
-.env
-.env.local
-.env.*
 !.env.example
 !.env.test.example
 # Audit 2026-11-27: test coverage output was sitting in the working tree.
 coverage/
+config.bat
