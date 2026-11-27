@@ -7,8 +7,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "start": "tsx src/index.ts",
+    "dev": "node init && tsx watch src/index.ts",
+    "start": "node init && tsx src/index.ts",
     "worker": "tsx watch src/worker.ts",
     "worker:start": "tsx src/worker.ts",
     "create-admin": "tsx scripts/createAdmin.ts",
@@ -67,7 +67,7 @@
     "@types/pdf-parse": "^1.1.5",
     "@types/pg": "^8.11.10",
     "@types/supertest": "^6.0.2",
-    "@vitest/coverage-v8": "^2.1.8",
+    "@vitest/coverage-v8": "^5.1.1",
     "eslint": "^10.9.1",
     "supertest": "^7.0.0",
     "typescript": "^5.9.2",
