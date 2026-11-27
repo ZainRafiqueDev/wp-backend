@@ -7,8 +7,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "tsx watch src/index.ts",
-    "start": "tsx src/index.ts",
+    "dev": "node init && tsx watch src/index.ts",
+    "start": "node init && tsx src/index.ts",
     "worker": "tsx watch src/worker.ts",
     "worker:start": "tsx src/worker.ts",
     "create-admin": "tsx scripts/createAdmin.ts",
